@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_country_tree_enable_create" model="ir.ui.view">
+        <field name="name">res.country.list.enable.create</field>  <!-- updated name for clarity -->
+        <field name="model">res.country</field>
+        <field name="inherit_id" ref="base.view_country_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//list" position="attributes">
+                <attribute name="create">true</attribute>
+                <!-- Optional: also enable import if you want it -->
+                <!-- <attribute name="import">true</attribute> -->
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

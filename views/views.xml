@@ -1,0 +1,60 @@
+<odoo>
+  <data>
+    <!-- explicit list view definition -->
+<!--
+    <record model="ir.ui.view" id="add_country_create.list">
+      <field name="name">add_country_create list</field>
+      <field name="model">add_country_create.add_country_create</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="name"/>
+          <field name="value"/>
+          <field name="value2"/>
+        </list>
+      </field>
+    </record>
+-->
+
+    <!-- actions opening views on models -->
+<!--
+    <record model="ir.actions.act_window" id="add_country_create.action_window">
+      <field name="name">add_country_create window</field>
+      <field name="res_model">add_country_create.add_country_create</field>
+      <field name="view_mode">list,form</field>
+    </record>
+-->
+
+    <!-- server action to the one above -->
+<!--
+    <record model="ir.actions.server" id="add_country_create.action_server">
+      <field name="name">add_country_create server</field>
+      <field name="model_id" ref="model_add_country_create_add_country_create"/>
+      <field name="state">code</field>
+      <field name="code">
+        action = {
+          "type": "ir.actions.act_window",
+          "view_mode": "list,form",
+          "res_model": model._name,
+        }
+      </field>
+    </record>
+-->
+
+    <!-- Top menu item -->
+<!--
+    <menuitem name="add_country_create" id="add_country_create.menu_root"/>
+-->
+    <!-- menu categories -->
+<!--
+    <menuitem name="Menu 1" id="add_country_create.menu_1" parent="add_country_create.menu_root"/>
+    <menuitem name="Menu 2" id="add_country_create.menu_2" parent="add_country_create.menu_root"/>
+-->
+    <!-- actions -->
+<!--
+    <menuitem name="List" id="add_country_create.menu_1_list" parent="add_country_create.menu_1"
+              action="add_country_create.action_window"/>
+    <menuitem name="Server to list" id="add_country_create" parent="add_country_create.menu_2"
+              action="add_country_create.action_server"/>
+-->
+  </data>
+</odoo>
